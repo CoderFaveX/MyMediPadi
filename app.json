@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "MediLinks",
-    "slug": "MediLinks",
+    "name": "MyMediPadi",
+    "slug": "MyMediPadi",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "medilinks",
+    "scheme": "mymedipadi",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
