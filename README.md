@@ -1,50 +1,135 @@
-# Welcome to your Expo app 👋
+# 🏥 MyMediPadi
+### Mobile Health Record & Appointment Booking System (Prototype)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+MyMediPadi is a **mobile-first healthcare appointment and medical record prototype** that allows patients to book doctor appointments, view test results, and manage their health information digitally.
 
-## Get started
+This project was developed as a **software engineering group assignment** to demonstrate the **Software Prototyping Model** in a real-life healthcare scenario.
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+# 📌 Problem Statement
 
-2. Start the app
+Many small clinics and hospitals still rely on:
 
-   ```bash
-   npx expo start
-   ```
+- paper records
+- manual appointment booking
+- long waiting queues
+- lost test results
 
-In the output, you'll find options to open the app in a
+These problems cause:
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+❌ delays  
+❌ double bookings  
+❌ poor record keeping  
+❌ bad patient experience  
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+# 🎯 Proposed Solution
 
-When you're ready, run:
+MyMediPadi provides:
 
-```bash
-npm run reset-project
-```
+✅ digital appointment booking  
+✅ secure authentication  
+✅ online medical results access  
+✅ centralized patient records  
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+All through a simple **mobile application + backend API**.
 
-## Learn more
+---
 
-To learn more about developing your project with Expo, look at the following resources:
+# 🧠 Development Approach (Prototyping Technique)
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+We adopted the **Software Prototyping Model**:
 
-## Join the community
+### Steps followed:
 
-Join our community of developers creating universal apps.
+1. Requirements gathering
+2. Quick design
+3. Rapid prototype build
+4. User feedback
+5. Refinement
+6. Final working prototype
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+This allows:
+
+- faster testing
+- early feedback
+- reduced development risk
+- better usability
+
+---
+
+# 🚀 Features Implemented (Prototype Scope)
+
+## 👤 Authentication
+- Register (name, email, password, role)
+- Email verification (Brevo SMTP)
+- Login (Passport local strategy)
+- Session-based authentication
+- Logout
+
+## 📅 Appointment System
+- Book appointment
+- Prevent double booking
+- View my appointments
+- Cancel appointment
+- Doctor schedule view
+
+## 🧾 Medical Records
+- Upload results (PDF/images)
+- View results history
+
+## 🛠 Admin (Basic)
+- View users
+- View appointments
+- Manage records
+
+## 🎨 UI
+- Clean, simple, mobile-friendly interface
+- Built with React Native (Expo)
+
+---
+
+# ❌ Not Included (Out of scope for prototype)
+
+To keep the project feasible:
+
+- Payments
+- Push notifications
+- Real-time chat
+- Lab integrations
+- Advanced security (OAuth, 2FA)
+- Deployment scaling
+
+---
+
+# 🧱 Tech Stack
+
+## Mobile
+- React Native (Expo)
+
+## Backend
+- Node.js
+- Express
+- Passport.js (authentication)
+
+## Database
+- PostgreSQL (Supabase) OR SQLite (local dev only)
+
+## Email
+- Brevo SMTP
+
+# 📸 Screenshots
+
+## 🔐 Login
+![Login Screen](./screenshots/login.png)
+
+## 📝 Register
+![Register Screen](./screenshots/register.png)
+
+## 🏠 Home Dashboard
+![Home](./screenshots/home.png)
+
+## 📅 Book Appointment
+![Appointment](./screenshots/medical_records.png)
