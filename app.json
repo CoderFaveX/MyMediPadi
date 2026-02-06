@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "MyMediPadi",
-    "slug": "MyMediPadi",
+    "slug": "mymedipadi",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -43,6 +43,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "d55b4fb1-e28f-4df7-9d17-dc4e0d972e97"
+      }
+    },
+    "owner": "fave2009"
   }
 }
